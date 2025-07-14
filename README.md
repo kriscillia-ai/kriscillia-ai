@@ -18,4 +18,4 @@
 I regularly share my knowledge to **democratize AI** and inspire the tech community.  
 Discover my projects and collaborations on [kriscillia.com](https://kriscillia.com).
 
-*Curious to collaborate or exchange ideas on AI, data science or deep tech? Don't hesitate to contact me.
+*Curious to collaborate or exchange ideas on AI, data science or deep tech? Don't hesitate to contact me : kongndes.kriscillia@gmail.com
