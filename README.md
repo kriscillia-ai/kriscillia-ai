@@ -1,8 +1,6 @@
+## 👩‍💻 Data Scientist & AI Engineer | Deep Tech Enthusiast | Entrepreneur
 
 ![technology-concept-with-futuristic-element](https://github.com/user-attachments/assets/27e147ae-720b-4bac-bfa5-d20aa908b1ee)
-
-
-## 👩‍💻 Data Scientist & AI Engineer | Deep Tech Enthusiast | Entrepreneur
 
 **Passionate about artificial intelligence, deep tech and innovation**, I've been exploring the frontiers of data science and emerging technologies since 2019. My goal: to design AI solutions that turn ideas into high-impact projects.
 
