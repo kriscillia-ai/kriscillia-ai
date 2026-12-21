@@ -1,10 +1,9 @@
-## 👩‍💻 AI Engineer · Forward Deployed · MLOps/Ingénierie Système (MBSE) - Jumeaux numériques & IA pour systèmes critiques | GenAI · Spatial AI · PINN · GNN
+## 👩‍💻 AI Engineer · Forward Deployed · MLOps/Systems Engineering (MBSE) - Digital Twins & AI for Critical Systems | GenAI · Spatial AI · PINN · GNN
 
 ![technology-concept-with-futuristic-element](https://github.com/user-attachments/assets/27e147ae-720b-4bac-bfa5-d20aa908b1ee)
 
 I build digital twins and AI agents that anticipate, make decisions, and ensure security—
-at the intersection of cutting-edge AI (GenAI, PINN, GNN, 3D Deep Learning) and the field
-(robotics, drones, embedded systems).
+at the intersection of cutting-edge AI (GenAI, PINN, GNN, 3D Deep Learning).
 
 ## This Repository
 
